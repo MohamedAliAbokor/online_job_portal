@@ -1,0 +1,43 @@
+# JobPortal - Do not track these files
+.env
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS files
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+
+# Node modules (if using frontend build tools in future)
+node_modules/
+package-lock.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database backups
+*.sql.backup
+database.backup
+
+# User uploads (keep uploads/ directory but ignore contents)
+# Uncomment below if you want to exclude uploaded files from version control
+# uploads/*
+# !uploads/.gitkeep
+
+# Cache files
+cache/
+.cache
+
+# Config with real credentials
+config/db.php (should use .env instead)
